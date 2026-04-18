@@ -1,0 +1,58 @@
+{
+  "company_name": "AdityaMart",
+  "company_description": "AdityaMart is a modern e-commerce platform offering electronics, gadgets, and lifestyle products with fast delivery and reliable customer service.",
+
+  "categories": [
+    {
+      "title": "Products",
+      "content": "We offer smartphones, laptops, headphones, smartwatches, and accessories from top brands like Apple, Samsung, Sony, and more."
+    },
+    {
+      "title": "Shipping Policy",
+      "content": "We provide free standard shipping on all orders. Delivery usually takes 3-5 business days. Express delivery is available in select cities."
+    },
+    {
+      "title": "Refund Policy",
+      "content": "Customers can request a refund within 7 days of delivery. The product must be unused and in original packaging. Refunds are processed within 5-7 business days."
+    },
+    {
+      "title": "Return Policy",
+      "content": "Returns are accepted within 7 days for damaged or defective items. Customers must upload proof images during the return request."
+    },
+    {
+      "title": "Order Tracking",
+      "content": "You can track your order using your Order ID. Simply type your Order ID like ORD001 in the chat."
+    },
+    {
+      "title": "Customer Support",
+      "content": "Our support team is available 24/7 to assist you with any queries related to orders, refunds, or products."
+    }
+  ],
+
+  "mock_orders": {
+    "ORD001": {
+      "item": "iPhone 15",
+      "status": "Shipped",
+      "expected_delivery": "2026-04-20",
+      "tracking_number": "TRK123456"
+    },
+    "ORD002": {
+      "item": "Samsung Galaxy S23",
+      "status": "Out for Delivery",
+      "expected_delivery": "2026-04-18",
+      "tracking_number": "TRK654321"
+    },
+    "ORD003": {
+      "item": "Sony WH-1000XM5 Headphones",
+      "status": "Delivered",
+      "expected_delivery": "2026-04-15",
+      "tracking_number": "TRK112233"
+    },
+    "ORD004": {
+      "item": "Apple Watch Series 9",
+      "status": "Processing",
+      "expected_delivery": "2026-04-25",
+      "tracking_number": "TRK445566"
+    }
+  }
+}
